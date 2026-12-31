@@ -1,7 +1,7 @@
 > **This is a modified version of ONLYOFFICE desktop-apps (K-Office fork, changed on 2026-12-31, based on v10.0.0.169).**
 > It is not an ONLYOFFICE product and is not supported by Ascensio System SIA. License: GNU AGPL v3, see [LICENSE](LICENSE).
 >
-> Changed: the name of the program and the places of its data and settings on Windows. Build it without `updmodule`, otherwise an update would replace it with the original program. Document protection is in the K-Office fork of desktop-sdk.
+> Changed: the name, logo and icons of the program, the About window, and the places of its data and settings on Windows. ONLYOFFICE is a trademark of Ascensio System SIA. Build it without `updmodule`, otherwise an update would replace it with the original program. Document protection is in the K-Office fork of desktop-sdk.
 
 # ONLYOFFICE desktop apps: Frontend
 

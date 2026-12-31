@@ -1,4 +1,4 @@
-/*
+﻿/*
  * Copyright (C) Ascensio System SIA, 2009-2026
  *
  * This program is a free software product. You can redistribute it and/or
@@ -154,11 +154,16 @@ void CMainWindowImpl::refreshAboutVersion()
 #if defined(ABOUT_PAGE_APP_NAME)
     _json_obj["appname"]    = ABOUT_PAGE_APP_NAME;
 #else
-    // _json_obj["appname"]    = WINDOW_NAME;
-    _json_obj["appname"]    = "ONLYOFFICE Desktop Editors";
+    // K-Office fork: the additional terms in LICENSE ask to name the original program and to say that this one is modified
+    const bool _is_ko = CLangater::getCurrentLangCode().startsWith("ko");
+    _json_obj["appname"]    = QString::fromUtf8(_is_ko ? u8"K-Office 데스크톱" : u8"K-Office Desktop");
 #endif
-    _json_obj["rights"]     = ABOUT_COPYRIGHT_STR;
-    _json_obj["link"]       = URL_SITE;
+    _json_obj["rights"]     = QString::fromUtf8(_is_ko ?
+            u8"Ascensio System SIA가 개발한 ONLYOFFICE Desktop Editors를 바탕으로 수정한 버전입니다(" FORK_CHANGED u8" 수정). " :
+            u8"This is a modified version (changed on " FORK_CHANGED u8") based on ONLYOFFICE Desktop Editors, the original software developed by Ascensio System SIA. ")
+            + QString::fromUtf8(ABOUT_COPYRIGHT_STR);
+    _json_obj["link"]       = URL_FORK_SOURCE;
+    _json_obj["site"]       = QString::fromUtf8(_is_ko ? u8"소스 코드" : u8"Source code");
 //    _json_obj["changelog"]  = "https://github.com/ONLYOFFICE/DesktopEditors/blob/master/CHANGELOG.md";
 
     QString _package = QSettings(qApp->applicationDirPath() + "/converter/package.config", QSettings::IniFormat).value("package").toString();

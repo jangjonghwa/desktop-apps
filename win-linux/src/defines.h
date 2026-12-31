@@ -84,6 +84,8 @@
 #define ACTIONPANEL_CONNECT     255
 #define ACTIONPANEL_ACTIVATE    ACTIONPANEL_CONNECT + 1
 
+#define URL_FORK_SOURCE "https://github.com/jangjonghwa/desktop-apps"
+#define FORK_CHANGED "2026-12-31"
 #define URL_AGPL "https://www.gnu.org/licenses/agpl-3.0.en.html"
 #define DOWNLOAD_PAGE "https://www.onlyoffice.com/en/download-desktop.aspx"
 #define RELEASE_NOTES "https://github.com/ONLYOFFICE/DesktopEditors/blob/master/CHANGELOG.md"
