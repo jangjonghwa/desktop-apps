@@ -42,29 +42,30 @@
 #define reCmdLang           "--(keep)?lang[:|=](\\w{2,5})"
 
 #define APP_NAME "DesktopEditors"
-#define APP_TITLE "ONLYOFFICE"
+// K-Office fork: own name and own places for data and settings, so it can be installed next to ONLYOFFICE
+#define APP_TITLE "K-Office"
 #ifdef __linux
 # define APP_DATA_PATH "/onlyoffice/desktopeditors"
 # define REG_GROUP_KEY "onlyoffice"
 # define APP_MUTEX_NAME "asc:editors"
 # define DESKTOP_FILE_NAME "onlyoffice-desktopeditors"
 #else
-# define APP_DATA_PATH "/ONLYOFFICE/DesktopEditors"
-# define APP_REG_NAME  "ONLYOFFICE"
-# define REG_GROUP_KEY "ONLYOFFICE"
-# define REG_UNINST_KEY "ONLYOFFICE Desktop Editors"
-# define APP_MUTEX_NAME "TEAMLAB"
+# define APP_DATA_PATH "/K-Office Desktop"
+# define APP_REG_NAME  "K-Office"
+# define REG_GROUP_KEY "K-Office"
+# define REG_UNINST_KEY "K-Office Desktop"
+# define APP_MUTEX_NAME "K-OFFICE"
 #endif
 
-#define WINDOW_NAME "ONLYOFFICE"
+#define WINDOW_NAME "K-Office"
 #define WINDOW_TITLE WINDOW_NAME
-#define WINDOW_CLASS_NAME L"DocEditorsWindowClass"
+#define WINDOW_CLASS_NAME L"KOfficeWindowClass"
 #define WINDOW_EDITOR_CLASS_NAME L"SingleWindowClass"
 #define REG_APP_NAME "DesktopEditors"
 #define APP_DEFAULT_LOCALE "en-US"
 #define APP_DEFAULT_SYSTEM_LOCALE 1
-#define APP_USER_MODEL_ID "ASC.Documents.5"
-#define APP_SIMPLE_WINDOW_TITLE "ONLYOFFICE Editor"
+#define APP_USER_MODEL_ID "KOffice.Desktop"
+#define APP_SIMPLE_WINDOW_TITLE "K-Office"
 #define APP_PROTOCOL "oo-office"
 #define FILE_PREFIX "onlyoffice_"
 #define HTML_SCHEME "onlyoffice://plugin/"
